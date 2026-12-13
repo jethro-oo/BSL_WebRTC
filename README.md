@@ -20,7 +20,7 @@ Forked from [msuiit-ph/BSL_WebRTC](https://github.com/msuiit-ph/BSL_WebRTC) for 
 | Name | GitHub Username | Contributions |
 | --- | --- | --- |
 | Zandrew I. Morano | [@ZforZan](https://github.com/ZforZan) | [e.g., Forked repo, .gitignore and SSL setup, merged pull requests] |
-| Jethro R. Hinayon | @jethro-oo (https://github.com/jethro-oo) | [e.g., Multi-participant signaling server in app.bzg] |
+| Jethro R. Hinayon | [@jethro-oo](https://github.com/jethro-oo) | [e.g., Multi-participant signaling server in app.bzg] |
 | [Member 3] | [@username] | [e.g., Multi-peer WebRTC client logic in index.html] |
 | [Member 4] | [@username] | [e.g., UI/UX redesign: header, grid, control bar] |
 | [Member 5] | [@username] | [e.g., README, screenshots, test video] |
